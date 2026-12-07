@@ -43,3 +43,8 @@ scAtlasVAE and scirpy have conflicting packages, so two environments are needed:
 
 - **Integration:** needs a GPU (run on a Titan RTX).
 - **DEG and TCR analysis:** run on an RTX 2080 Ti, but could also run on CPU with more than 50 GB of memory.
+
+## Contributors
+
+- [Rajesh Pal](https://github.com/Indianhedgehog)
+- [Claude](https://claude.com/claude-code) (Anthropic's AI assistant): simplified the notebooks and updated the README
